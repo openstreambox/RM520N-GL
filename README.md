@@ -77,6 +77,7 @@ Quectel RM520N-GL is 5G IoT module specially optimized for IoT/eMBB applications
 
 | Date | Version | Hint | Link |
 | --- | --- | --- | --- |
+| `2026-09-17` | *RM520NGLAAR03A04M4G_A0.305.A0.305* | `Firmware cannot be downgraded to ver. released before RM520NGLAAR01A07M4G_01.200.01.200` | <a href="https://drive.google.com/file/d/1ZoCSnV0fwjXD6AJNgJQ_YjqolMEQQ791/view?usp=sharing">Download</a> |
 | `2026-07-10` | *RM520NGLAAR03A03M4G_A0.305.A0.305* | `Firmware cannot be downgraded to ver. released before RM520NGLAAR01A07M4G_01.200.01.200` | <a href="https://drive.google.com/file/d/1vLy3cyfcX5odSjPc265nXdgvSJ-lPu6H/view?usp=sharing">Download</a> |
 | `2026-04-24` | *RM520NGLAAR03A03M4G_A0.304.A0.304* | `Firmware cannot be downgraded to ver. released before RM520NGLAAR01A07M4G_01.200.01.200` | <a href="https://drive.google.com/file/d/13bT-Hk_s-1Rlj7hUoB2dHKKY09Yv0km4/view?usp=sharing">Download</a> |
 | `2026-01-29` | *RM520NGLAAR03A03M4G_A0.303.A0.303* | `Firmware cannot be downgraded to ver. released before RM520NGLAAR01A07M4G_01.200.01.200` | <a href="https://drive.google.com/file/d/1mzMGh8Qk7Luf4Bb4hKPpbOwuaKo7FbkS/view?usp=sharing">Download</a> |
